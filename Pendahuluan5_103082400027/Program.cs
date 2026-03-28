@@ -6,5 +6,9 @@ class Program
     {
         HaloGeneric halo = new HaloGeneric();
         halo.SapaUser<string>("Radit");
+
+        DataGeneric<string> data = new DataGeneric<string>("103082400027");
+        data.PrintData();
+
     }
 }
